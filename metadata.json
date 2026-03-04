@@ -1,0 +1,5 @@
+{
+  "name": "FileShare Hub",
+  "description": "A modern, simple file sharing application for uploading and downloading files.",
+  "requestFramePermissions": []
+}
